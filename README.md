@@ -6,10 +6,6 @@ Web-based monitoring of a physical Linux server and an office Windows laptop, vi
 - **Wazuh** shows security: alerts, vulnerabilities, file integrity and configuration checks.
 - **Docker Compose** runs the monitoring stack and the file server stack, so each part can be rebuilt on a new machine quickly.
 
-![Project diagram](docs/diagram.png)
-
-> Add the full-resolution Obsidian canvas export as `docs/diagram.png`.
-
 ---
 
 ## Architecture
